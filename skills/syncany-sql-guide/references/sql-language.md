@@ -149,6 +149,8 @@ INSERT INTO order_summary (uid, total_amount)
 VALUES (1001, 99.50);
 ```
 
+需要按关联键更新、增量合并或按范围重刷数据时，见 [INSERT 写入模式](insert-modes.md)。
+
 ### UPDATE
 
 ```sql
