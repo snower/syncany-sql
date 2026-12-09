@@ -1,6 +1,6 @@
 ---
 name: syncany-sql-guide
-description: Use when users need Chinese guidance for installing, configuring, querying, using functions, or extending Syncany-SQL with Python.
+description: Use when users need Chinese guidance on installing or configuring Syncany-SQL, writing SQL or Raw Query with native database syntax, using functions, or integrating with Python.
 ---
 
 # Syncany-SQL 使用指南
@@ -20,6 +20,7 @@ Syncany-SQL 支持的是 MySQL 风格的 SQL 子集，不应视为完整 MySQL �
 | 安装、命令行、SQL 文件执行或 Python API 入门 | [开始使用](references/getting-started.md) |
 | 配置、数据源、变量、`USE`、`SET` 或启用扩展 | [配置与数据源](references/configuration-and-sources.md) |
 | JOIN、聚合、窗口函数、DML 或其他 SQL 写法 | [SQL 语言](references/sql-language.md) |
+| Raw Query、虚拟视图、内嵌 MySQL 原生 SQL、MongoDB 聚合管道或 Elasticsearch DSL | [Raw Query：内嵌数据库原生查询](references/raw-query.md) |
 | 内置函数、函数签名、空值行为或方言差异 | [内置函数](references/built-in-functions.md) |
 | Python 模块、注册函数、`PYEVAL`、`PYEVALT` 或相关风险 | [Python 扩展](references/python-extensions.md) |
 

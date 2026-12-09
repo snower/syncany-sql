@@ -117,7 +117,7 @@ SET @imports = '{"math": "math"}';
 SET @options = '{"batch_size": 500}';
 ```
 
-可用的命名空间包括 `@databases`、`@imports`、`@sources`、`@defines`、`@variables`、`@options`、`@caches`、`@virtual_views` 和 `@config`。`SET global ...` 修改全局运行时环境，例如：
+可用的命名空间包括 `@databases`、`@imports`、`@sources`、`@defines`、`@variables`、`@options`、`@caches` 和 `@config`。注册虚拟视图使用 `@config.databases.<数据源>.virtual_views.<名称>`，见 [Raw Query](raw-query.md)。`SET global ...` 修改全局运行时环境，例如：
 
 ```sql
 SET global @variables = '{"report_limit": 500}';
